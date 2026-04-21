@@ -3,7 +3,7 @@ def harvest_recur(days, day):
     if day > days:
         print("Harvest time!")
     else:
-        print("Day ", day)
+        print("Day", day)
         harvest_recur(days, day + 1)
 
 
